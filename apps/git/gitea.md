@@ -7,7 +7,7 @@ Can easily mirror repos from different sources (periodically re-syncing them), a
 
 - [Homepage](https://gitea.io/en-us/)
 - [Github repo](https://github.com/go-gitea/)
-- [Docker guide](https://docs.gitea.io/en-us/install-with-docker/)
+- [Docker guide](https://docs.gitea.com/installation/install-with-docker)
 
 
 ## docker-compose.yml
