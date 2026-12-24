@@ -285,6 +285,7 @@ The aims is to provide a ready-to-run recipes that you can just copy, paste and 
 - [LibreNMS](https://github.com/librenms/docker) 🔗 - ugly
 - [SolidPing](https://github.com/fclairamb/solidping) 🔗 - Uptime and synthetic monitoring in one Go binary or Docker image (SQLite by default), with status pages and alerts.
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) 🔗 - Website uptime, TLS and domain expiry monitoring with public status pages. Runs from source with Docker Compose.
+- [probectl](https://github.com/ctlplne/probectl#try-it) 🔗 - Self-hosted network monitoring with synthetic tests and flow analytics. The Docker Compose demo starts a console and two test agents.
 
 
 
