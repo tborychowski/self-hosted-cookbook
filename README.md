@@ -198,6 +198,7 @@ The aims is to provide a ready-to-run recipes that you can just copy, paste and 
   - [reverse-dns-check](https://www.debouncer.com/reverse-dns-check) 🔗
   - [DNS Records checker](https://www.digwebinterface.com/) 🔗
   - [Email Spam Tester](https://email-spam-tester.com/) 🔗 - Send a test mail and get SPF/DKIM/DMARC, blocklist checks and the folder it was filed under (free, no signup).
+  - [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) 🔗 - Check a public domain's DMARC, SPF, DNSSEC, CAA and SMTP TLS-RPT records over DNS-over-HTTPS with a locally verifiable SHA-256 receipt (free, no signup).
   - [Domain security checker](https://www.hardenize.com/) 🔗
   - [ImmuniWeb - Email Security Test](https://www.immuniweb.com/email/) 🔗
   - [ImmuniWeb - Website Security Test](https://www.immuniweb.com/websec/) 🔗
