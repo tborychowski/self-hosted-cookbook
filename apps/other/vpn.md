@@ -41,3 +41,11 @@ services:
     image: ghcr.io/linuxserver/jackett
     network_mode: "container:gluetun"
 ```
+
+## Check that traffic goes through the tunnel
+Public IP seen by a container that shares gluetun's network (it should be the VPN server's IP, not yours):
+```sh
+docker run --rm --network=container:gluetun alpine:3.20 sh -c "wget -qO- https://ipinfo.io"
+```
+
+To check DNS from a browser, enable the built-in HTTP proxy (`HTTPPROXY=on` and uncomment the `8888:8888/tcp` port), set it as the browser proxy, then open a DNS leak test such as [dnsleaktest.com](https://www.dnsleaktest.com/) or [AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test). The resolvers listed should belong to the DNS-over-TLS provider gluetun uses (Cloudflare by default), not to your ISP.
